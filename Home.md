@@ -5,8 +5,9 @@ Modular MODEL VIEW CONTROLLER with Router
 
 /*
 
-Created on Tue Oct 31 2023
-Copyright (c) 2023 BitsHost
+Created on Tue Oct 31 2023 
+Copyright (c) 2023 BitsHost 
+
 */
 
 Rasmus Lerdorf: PHP Frameworks all suck!
@@ -33,7 +34,8 @@ Development-Centric: MMVC was designed with development in mind. You can steer y
 
 What truly sets MMVC apart is its ability to harness the latest PHP capabilities without constraint. No more endless loops, as this framework liberates your development possibilities.
 
-BitsHost Team
+[BitsHost](https://bitshost.biz/) Team
+
 
 Diagram: (https://github.com/BitsHost/BitsHost-MMVC/assets/23263143/e15ae7f8-e37e-41e3-8c0b-5eab38b6a425)
 
