@@ -36,7 +36,5 @@ What truly sets MMVC apart is its ability to harness the latest PHP capabilities
 
 [BitsHost](https://bitshost.biz/) Team
 
-
-Diagram: (https://github.com/BitsHost/BitsHost-MMVC/assets/23263143/e15ae7f8-e37e-41e3-8c0b-5eab38b6a425)
-
-File Structure: (https://github.com/BitsHost/BitsHost-MMVC/assets/23263143/62148f96-02b1-40ed-8f8c-663a5038f1e0)
+![FileStructure](https://github.com/BitsHost/BitsHost-MMVC/assets/23263143/5c293c51-d859-4068-8927-ceb157cd590c)
+![Diagram](https://github.com/BitsHost/BitsHost-MMVC/assets/23263143/86b80655-5d31-42e7-bc60-d375ba7100d2)
