@@ -3,6 +3,8 @@ Welcome to the BitsHost-MMVC wiki!
 BitsHost-MMVC
 Modular MODEL VIEW CONTROLLER with Router
 
+[Hierarchical Model‐View‐Controller (HMVC)](https://github.com/BitsHost/BitsHost-MMVC/wiki/Hierarchical-Model%E2%80%90View%E2%80%90Controller-(HMVC))
+
 /*
 
 Created on Tue Oct 31 2023 
