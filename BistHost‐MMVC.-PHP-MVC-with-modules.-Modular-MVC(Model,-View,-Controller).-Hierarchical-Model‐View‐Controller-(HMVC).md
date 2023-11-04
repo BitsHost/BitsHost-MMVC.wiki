@@ -3,20 +3,18 @@ Welcome to the BitsHost-MMVC wiki!
 BitsHost-MMVC
 Modular MODEL VIEW CONTROLLER with Router
 
+The idea underlying MMVC is HMVC.
 [Hierarchical Model‐View‐Controller (HMVC)](https://github.com/BitsHost/BitsHost-MMVC/wiki/Hierarchical-Model%E2%80%90View%E2%80%90Controller-(HMVC))
 
-/*
-
-Created on Tue Oct 31 2023 
-Copyright (c) 2023 BitsHost 
-
-*/
 
 Rasmus Lerdorf: PHP Frameworks all suck!
-
 https://www.youtube.com/watch?v=DuB6UjEsY_Y&ab_channel=matperino
 
-Introducing MODULAR MVC - Empowering Your Development
+
+Introducing MMVC - MODULAR MVC - Empowering Your Development
+
+HMVC is a variant of MVC, which is a popular design for arranging web application components. The program is divided into three components by MVC: the model, which handles the data and logic; the view, which presents the data and user interface; and the controller, which mediates interactions between the model and the view. HMVC provides another level of abstraction by letting each controller to have its own sub-controllers and sub-views, resulting in a module hierarchy. Each module can connect with other modules or the main controller, but it can also function autonomously and encapsulate its own functions.
+
 
 In the realm of modern frameworks, it often feels like they do everything except what truly matters. These frameworks tend to add layers of abstraction that demand you to learn new skills and pathways whenever you decide to switch. They also tend to clutter themselves with superfluous options, solving simple problems in needlessly convoluted ways.
 
