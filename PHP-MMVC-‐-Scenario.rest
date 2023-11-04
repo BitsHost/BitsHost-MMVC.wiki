@@ -1,6 +1,6 @@
 What is the purpose of this?
 
-Scenario
+PHP MMVC Scenario
 
 When a web application contains several modules (or sub-applications/features), it grows in size.
 As a result, the more modules you include in your program, the more difficult it is to separate and manage the code.
