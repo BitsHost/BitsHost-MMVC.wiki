@@ -11,7 +11,7 @@ What is the key to resolving this?
 
 The aforementioned problem may be solved by developing application modules individually, without any direct dependencies on each other or the core application code.Developers should always use a modular system in which bigger components may be readily maintained individually over time. Once each module is ready for integration,it may be plugged into the main program with little to no modification.
 
-In summary, utilizing areas, the structure of a complicated asp.net MVC application may be readily maintained. The idea behind this is to allow us to divide a huge complicated program into multiple little portions known as regions.
+In summary, utilizing areas, the structure of a complicated PHP MVC application may be readily maintained. The idea behind this is to allow us to divide a huge complicated program into multiple little portions known as regions.
 
 These locations may have their own set of:
 1. Models
