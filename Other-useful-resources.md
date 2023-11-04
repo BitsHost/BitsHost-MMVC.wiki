@@ -1,0 +1,17 @@
+[Codepen](https://codepen.io/)
+
+[Stackoverflow](https://stackoverflow.com/)
+
+[Phpistols](https://phpistols.com/)
+
+[Miro](https://miro.com/)
+
+[Viewi](https://viewi.net/)
+
+[Packagist](https://packagist.org/)
+
+[Tiobe](https://www.tiobe.com/tiobe-index/)
+
+[W3schools](https://www.w3schools.com/)
+
+[Phpenthusiast](https://phpenthusiast.com/)
