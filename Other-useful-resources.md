@@ -15,3 +15,9 @@
 [W3schools](https://www.w3schools.com/)
 
 [Phpenthusiast](https://phpenthusiast.com/)
+
+[PHP The Right Way](https://phptherightway.com/)
+
+[Hasura](https://hasura.io/docs/latest/deployment/deployment-guides/index/)
+
+[Php FIG](https://www.php-fig.org/)
