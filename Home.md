@@ -1,1 +1,1 @@
-Welcome to the BitsHost-MMVC wiki!
+Welcome to the BitsHost MMVC wiki!
